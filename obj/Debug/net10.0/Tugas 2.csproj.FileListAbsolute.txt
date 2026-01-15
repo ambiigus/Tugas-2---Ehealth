@@ -1,0 +1,14 @@
+D:\ambi\data\Kuliah\Semester 1\Makul - Pemrograman Lanjut (SI303)\Tugas 2\bin\Debug\net10.0\Tugas 2.exe
+D:\ambi\data\Kuliah\Semester 1\Makul - Pemrograman Lanjut (SI303)\Tugas 2\bin\Debug\net10.0\Tugas 2.deps.json
+D:\ambi\data\Kuliah\Semester 1\Makul - Pemrograman Lanjut (SI303)\Tugas 2\bin\Debug\net10.0\Tugas 2.runtimeconfig.json
+D:\ambi\data\Kuliah\Semester 1\Makul - Pemrograman Lanjut (SI303)\Tugas 2\bin\Debug\net10.0\Tugas 2.dll
+D:\ambi\data\Kuliah\Semester 1\Makul - Pemrograman Lanjut (SI303)\Tugas 2\bin\Debug\net10.0\Tugas 2.pdb
+D:\ambi\data\Kuliah\Semester 1\Makul - Pemrograman Lanjut (SI303)\Tugas 2\obj\Debug\net10.0\Tugas 2.GeneratedMSBuildEditorConfig.editorconfig
+D:\ambi\data\Kuliah\Semester 1\Makul - Pemrograman Lanjut (SI303)\Tugas 2\obj\Debug\net10.0\Tugas 2.AssemblyInfoInputs.cache
+D:\ambi\data\Kuliah\Semester 1\Makul - Pemrograman Lanjut (SI303)\Tugas 2\obj\Debug\net10.0\Tugas 2.AssemblyInfo.cs
+D:\ambi\data\Kuliah\Semester 1\Makul - Pemrograman Lanjut (SI303)\Tugas 2\obj\Debug\net10.0\Tugas 2.csproj.CoreCompileInputs.cache
+D:\ambi\data\Kuliah\Semester 1\Makul - Pemrograman Lanjut (SI303)\Tugas 2\obj\Debug\net10.0\Tugas 2.dll
+D:\ambi\data\Kuliah\Semester 1\Makul - Pemrograman Lanjut (SI303)\Tugas 2\obj\Debug\net10.0\refint\Tugas 2.dll
+D:\ambi\data\Kuliah\Semester 1\Makul - Pemrograman Lanjut (SI303)\Tugas 2\obj\Debug\net10.0\Tugas 2.pdb
+D:\ambi\data\Kuliah\Semester 1\Makul - Pemrograman Lanjut (SI303)\Tugas 2\obj\Debug\net10.0\Tugas 2.genruntimeconfig.cache
+D:\ambi\data\Kuliah\Semester 1\Makul - Pemrograman Lanjut (SI303)\Tugas 2\obj\Debug\net10.0\ref\Tugas 2.dll
